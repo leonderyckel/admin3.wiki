@@ -28,7 +28,7 @@ Nous allons ensuite installer proxmox via le gui:
 
 <img width="1421" alt="Capture d’écran 2024-10-24 à 12 54 28" src="https://github.com/user-attachments/assets/281fbefe-bdbe-4e3d-a0dc-bf19675eb743">
 <img width="1421" alt="Capture d’écran 2024-10-24 à 12 54 28" src="https://github.com/user-attachments/assets/3176bf19-c3be-4247-9254-766146ca6696">
-<img width="1409" alt="Capture d’écran 2024-10-24 à 12 54 57" src="https://github.com/user-attachments/assets/afd0f500-a79c-4acc-9342-dd11a07a7b9a">
+
 
 
 <img width="1414" alt="Capture d’écran 2024-10-24 à 13 05 40" src="https://github.com/user-attachments/assets/b4430f47-2b73-4ef1-9f11-34074c18037d">
