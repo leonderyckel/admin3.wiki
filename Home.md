@@ -38,3 +38,7 @@ Nous allons ensuite installer proxmox via le gui:
 ![Capture d’écran 2024-10-24 123657](https://github.com/user-attachments/assets/8b219703-3eeb-4a0a-8a79-8f4f78ba7dc6)
 ![Capture d’écran 2024-10-24 133252](https://github.com/user-attachments/assets/f0e03e71-a2c2-433a-b788-e41a6d49a237)
 
+### 4 connexion rdp
+
+
+
