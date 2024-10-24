@@ -16,15 +16,19 @@ L'infrastructure que nous avons mise en place se compose de :
 
 Nous allons  nous connecter au gui et installer proxmox sur la vm 4311 de l hyperviseur 03 (nous sommes le groupe 31) via ce lien https://hyp-03.lssystem.be/ 
 <img width="1719" alt="Capture d’écran 2024-10-24 à 12 36 04" src="https://github.com/user-attachments/assets/99a2e064-397c-47d4-bc31-663fb8a58575">
-Nous allons ensuite installer proxmox via le gui et mettre les informations suivantes au niveau de l ip : <br>
-Management Interface : enp6s18 <br>
-Hostname (FQDN) : hyp-stu-311.ephec.lab <br>
-IP Address: 172.16.0.31/24 <br>
-Gateway : 172.16.0.1 <br>
-DNS Server : 1.1.1.1
-### 
+Nous allons ensuite installer proxmox via le gui:
+
+<img width="1416" alt="Capture d’écran 2024-10-24 à 12 52 37" src="https://github.com/user-attachments/assets/8e2ac21e-62ee-4fa9-8c3e-043137cbf3e4">
 
 
+<img width="1414" alt="Capture d’écran 2024-10-24 à 12 53 25" src="https://github.com/user-attachments/assets/9214e86f-906a-4fd2-96b6-2a8127dc460b">
+
+<img width="1419" alt="Capture d’écran 2024-10-24 à 12 53 51" src="https://github.com/user-attachments/assets/f07b3ff6-41fa-482e-8573-4151b0ec8e49">
 
 
+<img width="1421" alt="Capture d’écran 2024-10-24 à 12 54 28" src="https://github.com/user-attachments/assets/281fbefe-bdbe-4e3d-a0dc-bf19675eb743">
+<img width="1421" alt="Capture d’écran 2024-10-24 à 12 54 28" src="https://github.com/user-attachments/assets/3176bf19-c3be-4247-9254-766146ca6696">
+<img width="1409" alt="Capture d’écran 2024-10-24 à 12 54 57" src="https://github.com/user-attachments/assets/afd0f500-a79c-4acc-9342-dd11a07a7b9a">
 
+
+<img width="1414" alt="Capture d’écran 2024-10-24 à 13 05 40" src="https://github.com/user-attachments/assets/b4430f47-2b73-4ef1-9f11-34074c18037d">
