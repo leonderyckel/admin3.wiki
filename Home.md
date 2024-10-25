@@ -31,9 +31,6 @@ Nous allons ensuite installer proxmox via le gui:
 
 <img width="1414" alt="Capture d’écran 2024-10-24 à 13 05 40" src="https://github.com/user-attachments/assets/b4430f47-2b73-4ef1-9f11-34074c18037d">
 
-La machine de la VM du routeur contient 3 interfaces réseaux. L'interface linux bridge vmbr0 connecté à une interface réseau physique qui a une adresse IP qui est directement connecté à internet, et les 2 interfaces linux bridge vmbr1 et vmbr2 ne sont pas connectés à aucune interface réseau physique. Ces 2 bridge seront utilisés par le client 1 et le client 2 respectivement pour pouvoir communiquer entre eux en passant par le routeur.
-
-![Capture](https://github.com/user-attachments/assets/deeafaa0-b2dd-4282-ac17-18f8616c8d93)
 
 Voici la configuration réseau de la VM routeur dans le fichier /etc/network/interfaces.
 On voit son adresse IP WAN 172.16.0.131 qui lui permet de communiquer avec internet ainsi que les 2 adresses IP 10.0.2.131 et 10.0.1.131 qui sont les IP des interfaces vmbr2 et vmbr1.
@@ -61,7 +58,9 @@ Nous avons créé trois machines virtuelles (VM) dans Proxmox, chacune ayant des
 
 ### 7 adressage ip
 
-Pour VM0, nous avons assigné l’adresse IP 172.16.0.132 sur l'interface connectée au bridge vmbr0, avec une gateway en 172.16.0.1. En configurant uniquement cette interface, nous nous assurons que la machine aura accès à internet et qu'il n'y aura pas de conflits potentiels avec les autres interfaces lors des futures configurations. Par la suite, nous avons également ajouté des configurations IP pour les interfaces reliées à vmbr1 et vmbr2, afin de garantir la connectivité entre VM1 et VM2.
+La machine de la VM du routeur contient 3 interfaces réseaux. L'interface linux bridge vmbr0 connecté à une interface réseau physique qui a une adresse IP qui est directement connecté à internet, et les 2 interfaces linux bridge vmbr1 et vmbr2 ne sont pas connectés à aucune interface réseau physique. Ces 2 bridge seront utilisés par le client 1 et le client 2 respectivement pour pouvoir communiquer entre eux en passant par le routeur.
+
+![Capture](https://github.com/user-attachments/assets/deeafaa0-b2dd-4282-ac17-18f8616c8d93)
 
 Voici la configuration du client 2. La logique pour le client 1 est la même. Il a fallu lui attacher le linux bridge vmbr0, car le processus d'installation de debian nécessite une connexion à internet pour installer les paquets. Ensuite, il faut enlever cette interface réseau pour n'utiliser que celui qui lui est dédié (vmbr2 dans le cas de la VM client 2)
 
