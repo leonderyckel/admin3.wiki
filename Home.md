@@ -31,7 +31,8 @@ Nous allons ensuite installer proxmox via le gui:
 
 <img width="1414" alt="Capture d’écran 2024-10-24 à 13 05 40" src="https://github.com/user-attachments/assets/b4430f47-2b73-4ef1-9f11-34074c18037d">
 
-la machine de la VM du routeur contient 3 interfaces réseaux. L'interface linux bridge vmbr0 connecté à l'interface réseau physique et donc directement à internet, et les 2 interfaces linux bridge vmbr1 et vmbr2 n'ont pas d'adresse IP de sortie.
+La machine de la VM du routeur contient 3 interfaces réseaux. L'interface linux bridge vmbr0 connecté à l'interface réseau physique et donc directement à internet, et les 2 interfaces linux bridge vmbr1 et vmbr2 n'ont pas d'adresse IP de sortie. Ces 2 bridge seront utilisés par le client 1 et le client 2 respectivement pour pouvoir communiquer entre eux en passant par le routeur.
+
 ![Capture](https://github.com/user-attachments/assets/deeafaa0-b2dd-4282-ac17-18f8616c8d93)
 
 ![Capture d’écran 2024-10-24 123153](https://github.com/user-attachments/assets/9fec7a9f-ba82-4a3a-89ef-ea37e2705e47)
