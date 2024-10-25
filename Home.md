@@ -71,4 +71,5 @@ Voici la configuration du client 2. La logique pour le client 1 est la même. Il
 ### 8 ping
 
 Voici un ming entre la machine VM1 qui représente le client 1 et la machine VM2 du client 2. Le ping se fait vers l'adresse 10.0.2.10
+
 ![379852161-cdc03252-fbed-4500-ac41-fceb05a015aa](https://github.com/user-attachments/assets/a01cb448-bd0e-4a8e-890d-67ea3541d4ea)
