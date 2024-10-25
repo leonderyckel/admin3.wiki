@@ -40,7 +40,7 @@ On voit son adresse IP WAN 172.16.0.131 qui lui permet de communiquer avec inter
 
 ![Capture d’écran 2024-10-24 123153](https://github.com/user-attachments/assets/9fec7a9f-ba82-4a3a-89ef-ea37e2705e47)
 
-Pour que la machine routeur puisse fonctionner, il a fallu décommenter la ligne
+Pour que la machine routeur puisse fonctionner, il a fallu décommenter la ligne "net.ipv4.ip_forward=1" dans le fichier /etc/sysctl.conf. Cela permet à ce router d'activer l'IP forwarding sur Linux.
 
 ![Capture d’écran 2024-10-24 123657](https://github.com/user-attachments/assets/8b219703-3eeb-4a0a-8a79-8f4f78ba7dc6)
 
