@@ -66,3 +66,7 @@ Pour VM0, nous avons assigné l’adresse IP 172.16.0.132 sur l'interface connec
 Voici la configuration du client 2. La logique pour le client 1 est la même. Il a fallu lui attacher le linux bridge vmbr0, car le processus d'installation de debian nécessite une connexion à internet pour installer les paquets. Ensuite, il faut enlever cette interface réseau pour n'utiliser que celui qui lui est dédié (vmbr2 dans le cas de la VM client 2)
 
 ![Capture d’écran 2024-10-24 133252](https://github.com/user-attachments/assets/f0e03e71-a2c2-433a-b788-e41a6d49a237)
+
+
+### 8 ping
+![379852161-cdc03252-fbed-4500-ac41-fceb05a015aa](https://github.com/user-attachments/assets/92d66300-760f-41aa-8415-d53405ea405c)
