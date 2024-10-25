@@ -69,4 +69,3 @@ Voici la configuration du client 2. La logique pour le client 1 est la même. Il
 
 
 ### 8 ping
-![379852161-cdc03252-fbed-4500-ac41-fceb05a015aa](https://github.com/user-attachments/assets/92d66300-760f-41aa-8415-d53405ea405c)
