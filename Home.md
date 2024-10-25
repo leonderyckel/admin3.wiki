@@ -31,7 +31,7 @@ Nous allons ensuite installer proxmox via le gui:
 
 <img width="1414" alt="Capture d’écran 2024-10-24 à 13 05 40" src="https://github.com/user-attachments/assets/b4430f47-2b73-4ef1-9f11-34074c18037d">
 
-La machine de la VM du routeur contient 3 interfaces réseaux. L'interface linux bridge vmbr0 connecté à l'interface réseau physique et donc directement à internet, et les 2 interfaces linux bridge vmbr1 et vmbr2 n'ont pas d'adresse IP de sortie. Ces 2 bridge seront utilisés par le client 1 et le client 2 respectivement pour pouvoir communiquer entre eux en passant par le routeur.
+La machine de la VM du routeur contient 3 interfaces réseaux. L'interface linux bridge vmbr0 connecté à une interface réseau physique qui a une adresse IP qui est directement connecté à internet, et les 2 interfaces linux bridge vmbr1 et vmbr2 ne sont pas connectés à aucune interface réseau physique. Ces 2 bridge seront utilisés par le client 1 et le client 2 respectivement pour pouvoir communiquer entre eux en passant par le routeur.
 
 ![Capture](https://github.com/user-attachments/assets/deeafaa0-b2dd-4282-ac17-18f8616c8d93)
 
@@ -40,7 +40,8 @@ On voit son adresse IP WAN 172.16.0.131 qui lui permet de communiquer avec inter
 
 ![Capture d’écran 2024-10-24 123153](https://github.com/user-attachments/assets/9fec7a9f-ba82-4a3a-89ef-ea37e2705e47)
 
-Voici la configuration du client 2. La logique pour le client 1 est la même. Il a fallu lui attacher le linux bridge vmbr0 car le processus d'installation de debian nécessite une connexion à internet pour installer les paquets. Ensuite il faut enlever cet interface réseau pour n'utiliser que celui qui lui est dédié (vmbr2 dans le cas de la VM client 2)
+Pour que la machine routeur puisse fonctionner, il a fallu décommenter la ligne
+
 ![Capture d’écran 2024-10-24 123657](https://github.com/user-attachments/assets/8b219703-3eeb-4a0a-8a79-8f4f78ba7dc6)
 
 
@@ -61,5 +62,7 @@ Nous avons créé trois machines virtuelles (VM) dans Proxmox, chacune ayant des
 ### 7 adressage ip
 
 Pour VM0, nous avons assigné l’adresse IP 172.16.0.132 sur l'interface connectée au bridge vmbr0, avec une gateway en 172.16.0.1. En configurant uniquement cette interface, nous nous assurons que la machine aura accès à internet et qu'il n'y aura pas de conflits potentiels avec les autres interfaces lors des futures configurations. Par la suite, nous avons également ajouté des configurations IP pour les interfaces reliées à vmbr1 et vmbr2, afin de garantir la connectivité entre VM1 et VM2.
+
+Voici la configuration du client 2. La logique pour le client 1 est la même. Il a fallu lui attacher le linux bridge vmbr0, car le processus d'installation de debian nécessite une connexion à internet pour installer les paquets. Ensuite, il faut enlever cette interface réseau pour n'utiliser que celui qui lui est dédié (vmbr2 dans le cas de la VM client 2)
 
 ![Capture d’écran 2024-10-24 133252](https://github.com/user-attachments/assets/f0e03e71-a2c2-433a-b788-e41a6d49a237)
