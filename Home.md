@@ -35,7 +35,12 @@ La machine de la VM du routeur contient 3 interfaces réseaux. L'interface linux
 
 ![Capture](https://github.com/user-attachments/assets/deeafaa0-b2dd-4282-ac17-18f8616c8d93)
 
+Voici la configuration réseau de la VM routeur dans le fichier /etc/network/interfaces.
+On voit son adresse IP WAN 172.16.0.131 qui lui permet de communiquer avec internet ainsi que les 2 adresses IP 10.0.2.131 et 10.0.1.131 qui sont les IP des interfaces vmbr2 et vmbr1.
+
 ![Capture d’écran 2024-10-24 123153](https://github.com/user-attachments/assets/9fec7a9f-ba82-4a3a-89ef-ea37e2705e47)
+
+Voici la configuration du client 2. La logique pour le client 1 est la même. Il a fallu lui attacher le linux bridge vmbr0 car le processus d'installation de debian nécessite une connexion à internet pour installer les paquets. Ensuite il faut enlever cet interface réseau pour n'utiliser que celui qui lui est dédié (vmbr2 dans le cas de la VM client 2)
 ![Capture d’écran 2024-10-24 123657](https://github.com/user-attachments/assets/8b219703-3eeb-4a0a-8a79-8f4f78ba7dc6)
 
 
