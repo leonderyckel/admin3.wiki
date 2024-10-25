@@ -36,9 +36,24 @@ Nous allons ensuite installer proxmox via le gui:
 
 ![Capture d’écran 2024-10-24 123153](https://github.com/user-attachments/assets/9fec7a9f-ba82-4a3a-89ef-ea37e2705e47)
 ![Capture d’écran 2024-10-24 123657](https://github.com/user-attachments/assets/8b219703-3eeb-4a0a-8a79-8f4f78ba7dc6)
+
+
+### 4 connexion rdp et à l'interface graphique
+
+Nous allons maintenant nous connecter en rdp a la machine via l'adresse mise dans le pdf du laboratoire, Ensuite, nous accédons à distance au jump server de l’hyperviseur n°3. Une fois connectés via RDP, nous accédons à l'interface graphique de Proxmox en ouvrant un navigateur et en entrant l'adresse suivante : https://172.16.0.32 , correspondant à l'IP de l'hyperviseur Proxmox pour notre groupe.
+
+
+### 5 Ajout des Linux Bridges et du volume zfs
+Connectés à Proxmox, nous avons ensuite configuré deux ponts réseau supplémentaires, appelés Linux Bridges, en gardant les paramètres par défaut pour chacun. Ces ponts, vmbr1 et vmbr2, sont nécessaires pour assurer la communication entre les futures machines virtuelles que nous allions déployer. Cette étape impliquait l'ajout des ponts dans l’onglet réseau de l’hyperviseur et l'application des changements pour garantir leur bonne configuration.
+Dans le but de configurer un espace de stockage nous avons mis en place un volume ZFS en RAID 1. Cette configuration utilise deux disques en miroir, garantissant ainsi la sécurité des données en cas de défaillance de l’un des disques. Nous avons accédé à l’onglet de gestion des disques de Proxmox, puis spécifié que le volume serait configuré en RAID 1 en utilisant les deux disques disponibles. Ce volume servira de stockage principal pour les futures machines virtuelles.
+
+### 6 Création des machines virtuelles
+
+Nous avons créé trois machines virtuelles (VM) dans Proxmox, chacune ayant des connexions réseau distinctes. VM0, configurée comme routeur, est reliée aux trois ponts vmbr0, vmbr1 et vmbr2. Ce rôle de routeur permettra à VM0 de fournir un accès à internet aux deux autres machines, VM1 et VM2, qui, elles, sont reliées respectivement aux ponts vmbr1 et vmbr2. Nous avons ajouté des interfaces réseau à VM0 pour faciliter cette connectivité étendue. Cela nous permettra d’établir une passerelle internet unique pour l’ensemble du réseau.
+
+
+### 7 adressage ip
+
+Pour VM0, nous avons assigné l’adresse IP 172.16.0.132 sur l'interface connectée au bridge vmbr0, avec une gateway en 172.16.0.1. En configurant uniquement cette interface, nous nous assurons que la machine aura accès à internet et qu'il n'y aura pas de conflits potentiels avec les autres interfaces lors des futures configurations. Par la suite, nous avons également ajouté des configurations IP pour les interfaces reliées à vmbr1 et vmbr2, afin de garantir la connectivité entre VM1 et VM2.
+
 ![Capture d’écran 2024-10-24 133252](https://github.com/user-attachments/assets/f0e03e71-a2c2-433a-b788-e41a6d49a237)
-
-### 4 connexion rdp
-
-
-
