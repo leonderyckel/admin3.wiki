@@ -33,11 +33,6 @@ Nous allons ensuite installer proxmox via le gui:
 
 
 
-Pour que la machine routeur puisse fonctionner, il a fallu décommenter la ligne "net.ipv4.ip_forward=1" dans le fichier /etc/sysctl.conf. Cela permet à ce router d'activer l'IP forwarding sur Linux.
-
-![Capture d’écran 2024-10-24 123657](https://github.com/user-attachments/assets/8b219703-3eeb-4a0a-8a79-8f4f78ba7dc6)
-
-
 ### 4 connexion rdp et à l'interface graphique
 
 Nous allons maintenant nous connecter en rdp a la machine via l'adresse mise dans le pdf du laboratoire, Ensuite, nous accédons à distance au jump server de l’hyperviseur n°3. Une fois connectés via RDP, nous accédons à l'interface graphique de Proxmox en ouvrant un navigateur et en entrant l'adresse suivante : https://172.16.0.32 , correspondant à l'IP de l'hyperviseur Proxmox pour notre groupe.
@@ -63,6 +58,10 @@ On voit son adresse IP WAN 172.16.0.131 qui lui permet de communiquer avec inter
 
 ![Capture d’écran 2024-10-24 123153](https://github.com/user-attachments/assets/9fec7a9f-ba82-4a3a-89ef-ea37e2705e47)
 
+Pour que la machine routeur puisse fonctionner, il a fallu décommenter la ligne "net.ipv4.ip_forward=1" dans le fichier /etc/sysctl.conf. Cela permet à ce router d'activer l'IP forwarding sur Linux.
+
+![Capture d’écran 2024-10-24 123657](https://github.com/user-attachments/assets/8b219703-3eeb-4a0a-8a79-8f4f78ba7dc6)
+
 
 Voici la configuration du client 2. La logique pour le client 1 est la même. Il a fallu lui attacher le linux bridge vmbr0, car le processus d'installation de debian nécessite une connexion à internet pour installer les paquets. Ensuite, il faut enlever cette interface réseau pour n'utiliser que celui qui lui est dédié (vmbr2 dans le cas de la VM client 2)
 
@@ -71,4 +70,5 @@ Voici la configuration du client 2. La logique pour le client 1 est la même. Il
 
 ### 8 ping
 
+Voici un ming entre la machine VM1 qui représente le client 1 et la machine VM2 du client 2. Le ping se fait vers l'adresse 10.0.2.10
 ![379852161-cdc03252-fbed-4500-ac41-fceb05a015aa](https://github.com/user-attachments/assets/a01cb448-bd0e-4a8e-890d-67ea3541d4ea)
