@@ -133,4 +133,6 @@ Une fois ces étapes terminées, le SAN sera prêt à être utilisé pour héber
 
 ![Capture d’écran 2024-11-18 174554](https://github.com/user-attachments/assets/987425c0-9583-420b-a38f-9fb3d986b4da)
 
+### 6. Migration de machines virtuelles
+
 
