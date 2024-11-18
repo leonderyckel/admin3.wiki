@@ -39,15 +39,12 @@ Pour permettre la communication et la gestion des hyperviseurs, trois nouveaux b
 
 
 Interface réseau | MAC adresse | Bridge Linux associé | Pont hyperviseur
--- | -- | --
+-- | -- | -- | -- 
 enp6s18 | bc:24:11:6c:4d:62 | vmbr0 | vmbr0 
 enp6s19 | bc:24:11:66:2E:E3 | migration | vmbr1
 enp6s20 | bc:24:11:78:AF:DA | san | vmbr2
 enp6s21 | bc:24:11:B9:CE:07 | lan | vmbr3
 
-<!--EndFragment-->
-</body>
-</html>
 
 
 **Bridge SAN**
