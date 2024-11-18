@@ -23,3 +23,11 @@ Avant de commencer, il est essentiel de configurer les hyperviseurs comme suit :
 * Hyperviseur principal : Nous allons maintenir les configurations existantes, notamment les interfaces réseau attachées aux bridges à des fins de gestion et de connectivité Internet.
 
 * Second hyperviseur : Installation de Proxmox et attribution d'une adresse IP différente de celle du premier hyperviseur en ajoutant 200 au dernier octet de l’adresse IP (pour nous par exemple, 172.16.0.31 → 172.16.0.231).
+
+* Installation et configuration initiale des hyperviseurs. Deux hyperviseurs nommés hyp-stu-311 et hyp-stu-312 ont été configurés. Lors de l’installation de Proxmox, les dépôts payants ont été désactivés afin de permettre l’accès aux mises à jour de sécurité sans frais supplémentaires. Les commandes suivantes ont été exécutées sur chaque hyperviseur :
+
+<pre> rm -r /etc/apt/sources.list.d/*
+echo "deb http://ftp.debian.org/debian bookworm main contrib" > /etc/apt/sources.list
+echo "deb http://ftp.debian.org/debian bookworm-updates main contrib" >> /etc/apt/sources.list
+echo "deb http://download.proxmox.com/debian/pve bookworm pve-no-subscription" >> /etc/apt/sources.list
+echo "deb http://security.debian.org/debian-security bookworm-security main contrib" >> /etc/apt/sources.list </pre>
