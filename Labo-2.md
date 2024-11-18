@@ -31,3 +31,23 @@ echo "deb http://ftp.debian.org/debian bookworm main contrib" > /etc/apt/sources
 echo "deb http://ftp.debian.org/debian bookworm-updates main contrib" >> /etc/apt/sources.list
 echo "deb http://download.proxmox.com/debian/pve bookworm pve-no-subscription" >> /etc/apt/sources.list
 echo "deb http://security.debian.org/debian-security bookworm-security main contrib" >> /etc/apt/sources.list </pre>
+
+### Mise en place des bridges réseau
+![Capture d’écran 2024-11-18 163644](https://github.com/user-attachments/assets/1153d33f-b349-43fd-8ed8-bf82fae7f26c)
+
+Pour permettre la communication et la gestion des hyperviseurs, trois nouveaux bridges Linux doivent être créés sur chaque hyperviseur :
+
+
+Interface réseau | MAC adresse | Bridge Linux associé | Pont hyperviseur
+-- | -- | --
+enp6s18 | bc:24:11:6c:4d:62 | vmbr0 | vmbr0 
+enp6s19 | bc:24:11:66:2E:E3 | migration | vmbr1
+enp6s20 | bc:24:11:78:AF:DA | san | vmbr2
+enp6s21 | bc:24:11:B9:CE:07 | lan | vmbr3
+
+<!--EndFragment-->
+</body>
+</html>
+
+
+**Bridge SAN**
