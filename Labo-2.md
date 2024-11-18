@@ -110,6 +110,27 @@ Nous nous connectons ensuite sur le second hyperviseur (127.16.0.231) pour que c
 
 Une fois cette configuration effectuée, chaque hyperviseur pourra accéder à l'autre via son interface, permettant une gestion centralisée et une communication transparente entre les deux nœuds.
 
+### 5. SAN
+La configuration du SAN commence par la mise en place d’un espace iSCSI. Rendez-vous dans le menu Datacenter, cliquez sur l’onglet Storage, puis sur "Add", et sélectionnez l’option "iSCSI".
 
+Un menu contextuel s’ouvre pour configurer l’espace iSCSI avec les paramètres suivants :\n
+
+Portal : Définissez l’adresse de la passerelle par défaut sur 10.250.3.1, où le "3" représente le numéro de l’hyperviseur en cours de configuration. <br>
+Nodes : Réglez cette option sur "All (No restrictions)" afin que tous les nœuds du cluster puissent accéder à cet espace. <br>
+Target : Choisissez la cible correspondant à votre numéro de groupe (par exemple, Iqn.2005-10.org.freenas.ctf:group31). <br>
+
+![Capture d’écran 2024-11-18 174532](https://github.com/user-attachments/assets/a136453d-7d45-48ff-9c85-c9ebcefe550e)
+
+Une fois l’espace iSCSI configuré, procédez à la création d’un espace LVM pour gérer le stockage des disques virtuels. Retournez dans le menu Datacenter > Storage, cliquez sur "Add", puis sélectionnez l’option "LVM".
+Ensuite, procédez à la création d’un volume LVM pour stocker les disques virtuels. Retournez dans Datacenter > Storage et cliquez à nouveau sur "Add", puis sélectionnez l'option "LVM".
+Un autre menu contextuel s'ouvre avec plusieurs champs à remplir : ID, Base Storage, Base Volume, Volume Group, Content, Nodes, Enable, Shared, et Wipe Removed Volumes.
+
+Base Storage : Sélectionnez l’espace iSCSI que vous venez de configurer.
+Base Volume : Choisissez le volume correspondant à votre groupe (32).
+Shared : Cochez cette option pour activer le partage entre nœuds.
+Nodes : Assurez-vous que l'option est réglée sur "All (No restrictions)".
+Une fois ces étapes terminées, le SAN sera prêt à être utilisé pour héberger les disques virtuels des machines configurées dans le cluster.
+
+![Capture d’écran 2024-11-18 174554](https://github.com/user-attachments/assets/987425c0-9583-420b-a38f-9fb3d986b4da)
 
 
