@@ -84,6 +84,29 @@ Le réseau local, appelé lan, est un pont utilisé pour permettre la communicat
 
 ![Capture d’écran 2024-11-18 170939](https://github.com/user-attachments/assets/37f81f11-b22c-4a25-8292-74fbf4d6aec9)
 
+### 4. Cluster
+
+Pour la création du cluster :
+
+Création du cluster sur le premier hyperviseur (127.16.0.31) :
+
+* Connectez-vous à l'interface Proxmox du premier hyperviseur.
+* Accédez à Datacenter > Cluster.
+* Cliquez sur le bouton "Create Cluster".
+* Choisissez un nom pour le cluster, par exemple, cluster-<31>.
+* Sélectionnez le réseau de migration (migration) comme réseau dédié au cluster.
+
+![Capture d’écran 2024-11-18 171952](https://github.com/user-attachments/assets/9695ef89-44b5-4452-9a18-8be15dc98b61)
+
+* Une fois le cluster créé, Il faut maintenant stocker la clé du cluster (Join Information)
+
+![Capture d’écran 2024-11-18 172102](https://github.com/user-attachments/assets/96806e9f-b6fc-4eac-9ed4-5378d52258c2)
+
+Nous nous connectons ensuite sur le second hyperviseur (127.16.0.231) pour que celui-ci rejoigne le cluster en y déposant la clé (Datacenter > Cluster > Join Cluster).
+
+![Capture d’écran 2024-11-18 173343](https://github.com/user-attachments/assets/249a0f8b-f7c9-4d51-a30e-2d89b844b68c)
+![Capture d’écran 2024-11-18 173546](https://github.com/user-attachments/assets/4477608c-47a6-441a-84fb-174c031c4672)
+
 
 
 
