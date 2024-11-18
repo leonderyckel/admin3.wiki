@@ -35,8 +35,6 @@ echo "deb http://security.debian.org/debian-security bookworm-security main cont
 ### Mise en place des bridges réseau
 ![Capture d’écran 2024-11-18 163644](https://github.com/user-attachments/assets/1153d33f-b349-43fd-8ed8-bf82fae7f26c)
 
-Pour permettre la communication et la gestion des hyperviseurs, trois nouveaux bridges Linux doivent être créés sur chaque hyperviseur :
-
 
 Interface réseau | MAC adresse | Bridge Linux associé | Pont hyperviseur
 -- | -- | -- | -- 
@@ -45,6 +43,25 @@ enp6s19 | bc:24:11:66:2E:E3 | migration | vmbr1
 enp6s20 | bc:24:11:78:AF:DA | san | vmbr2
 enp6s21 | bc:24:11:B9:CE:07 | lan | vmbr3
 
+Pour permettre la communication et la gestion des hyperviseurs, trois nouveaux bridges Linux doivent être créés sur chaque hyperviseur :
 
 
 **Bridge SAN**
+
+Le réseau de stockage SAN est un pont reliant les deux nœuds à un espace de stockage mutualisé. Ce pont joue un rôle crucial en assurant une gestion centralisée et une optimisation des ressources entre les hyperviseurs. Pour correctement lier ce pont à l'interface réseau correspondante (par exemple, enp6s20), il est nécessaire d'augmenter la valeur du MTU de 1500 octets (par défaut) à 9000 octets.
+
+Pour la configuration du pont SAN :\n
+
+Sur le premier hyperviseur, attribuez l'adresse IP 10.250.2.31
+![Capture d’écran 2024-11-18 165539](https://github.com/user-attachments/assets/d531a877-0ae1-45f0-ab7c-d802d80ca414)
+
+Sur le second hyperviseur, utilisez l'adresse IP 10.250.2.231.
+![Capture d’écran 2024-11-18 165604](https://github.com/user-attachments/assets/2314057d-da9c-4661-8532-5377c4dec773)
+Le pont san est relié à l'interface physique connectée au réseau SAN. Une fois configuré, appliquez les paramètres pour activer cette nouvelle architecture réseau optimisée.
+
+
+
+
+
+
+
