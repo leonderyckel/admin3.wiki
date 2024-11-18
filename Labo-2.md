@@ -20,8 +20,6 @@ Accès à une infrastructure réseau avec possibilité de configurer des bridges
 
 Avant de commencer, il est essentiel de configurer les hyperviseurs comme suit :
 
-* Hyperviseur principal : Maintenez les configurations existantes, notamment les interfaces réseau attachées aux bridges à des fins de gestion et de connectivité Internet.
+* Hyperviseur principal : Nous allons maintenir les configurations existantes, notamment les interfaces réseau attachées aux bridges à des fins de gestion et de connectivité Internet.
 
-* Second hyperviseur : Installez Proxmox et attribuez une adresse IP différente de celle du premier hyperviseur en ajoutant 200 au dernier octet de l’adresse IP (pour nous par exemple, 172.16.0.31 → 172.16.0.231).
-
-* Repositories Proxmox : Remplacez les dépôts par des repositories non payants pour recevoir les mises à jour de sécurité.
+* Second hyperviseur : Installation de Proxmox et attribution d'une adresse IP différente de celle du premier hyperviseur en ajoutant 200 au dernier octet de l’adresse IP (pour nous par exemple, 172.16.0.31 → 172.16.0.231).
