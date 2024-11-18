@@ -108,5 +108,8 @@ Nous nous connectons ensuite sur le second hyperviseur (127.16.0.231) pour que c
 ![Capture d’écran 2024-11-18 173546](https://github.com/user-attachments/assets/4477608c-47a6-441a-84fb-174c031c4672)
 
 
+Une fois cette configuration effectuée, chaque hyperviseur pourra accéder à l'autre via son interface, permettant une gestion centralisée et une communication transparente entre les deux nœuds.
+
+
 
 
