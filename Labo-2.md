@@ -75,6 +75,14 @@ Sur le second hyperviseur, utilisez l'adresse IP 10.250.3.231
 ![Capture d’écran 2024-11-18 170658](https://github.com/user-attachments/assets/78a11ef2-be99-4457-a4aa-ca306e7c72ca)
 
 
+**Bridge LAN**
+
+Le réseau local, appelé lan, est un pont utilisé pour permettre la communication directe entre les machines virtuelles des deux hyperviseurs. Ce pont est essentiel pour assurer des échanges rapides et efficaces entre les VMs, indépendamment de leur emplacement physique. l’option "VLAN aware" est activée pour permettre la gestion des VLANs. Enfin, le bridge est relié à l’interface physique connectée au réseau local (lan) via les "Bridge ports".
+
+**Pour la configuration du pont LAN :**
+
+
+![Capture d’écran 2024-11-18 170939](https://github.com/user-attachments/assets/37f81f11-b22c-4a25-8292-74fbf4d6aec9)
 
 
 
