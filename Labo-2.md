@@ -135,4 +135,16 @@ Une fois ces étapes terminées, le SAN sera prêt à être utilisé pour héber
 
 ### 6. Migration de machines virtuelles
 
+Nous allons procéder à la migration de l’une de nos machines virtuelles, actuellement hébergée sur l’hyperviseur "hyp-stu-311", vers "hyp-stu-312" dans le but d’optimiser la répartition des charges. La machine concernée par cette opération est notre vm 102.
+
+Pour commencer, il suffit de faire un clic droit sur VM2 et de sélectionner l’option "Migrate".
+
+Dans la fenêtre qui s’ouvre, l’option "Target node" permet de spécifier le nœud du cluster vers lequel migrer vm 102. Nous choisissons ici "hyp-stu-312".
+
+Cependant, il est possible que le bouton "Migrate" soit désactivé en raison de la présence d’un "local CD/DVD" attaché à la VM. Pour résoudre ce problème, il faut accéder à l’onglet "Hardware" de vm 102, sélectionner l’option "CD/DVD Drive", et choisir "Do not use any media".
+
+Une fois cette modification effectuée, le bouton "Migrate" devient actif. Nous pouvons alors lancer la migration vers "hyp-stu-312".
+
+Lorsque l’opération est terminée et que le message "TASK OK" s’affiche, cela confirme que VM102 a bien été migrée sur "hyp-stu-312" tout en restant fonctionnelle.
+
 
