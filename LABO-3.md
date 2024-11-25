@@ -18,12 +18,16 @@ Nous l'appelons D312 pour le node hyp-stu-312, nous faisons la même chose pour 
 ![Capture d’écran 2024-11-12 142236](https://github.com/user-attachments/assets/08851209-ee20-461a-92f3-d20b2b8d32bb)
 Nous sélectionnons les 2 nodes pour qu'ils puissent chacun accéder aux ressources du disque. Nous donnons le type ISO à content, car ce disque stockera des ISO
 
+## Installation des ISO
+
 ![Capture d’écran 2024-11-12 142437](https://github.com/user-attachments/assets/4122ef06-130d-4a23-8401-6a7636bb3331)
 
 Ici nous allons stocker les ISO nécessaire aux VM Windows Server 2022, ils sont stockés dans le disque D311. Il y a 2 ISO, l'ISO principal de l'OS Windows Server 2022 et un ISO VirtIO pour faire fonctionner la connexion réseau. Il faut aussi bien sélectionner Windows dans le Guest OS et la version 2022. 
 
 
 ![Capture d’écran 2024-11-14 172624](https://github.com/user-attachments/assets/b6b883ea-9f8f-4bee-b973-8675c95a3610)
+
+## Configuration de la machine
 
 Ensuite, nous lançons la VM, nous finissons la configuration de base et donnons un mot de passe. Un fois que cela est fait nous nous retrouvons sur le bureau Windows, il faut aller dans le disque D qui est le disque VirtIO et démarrer le programme "virtio-win-guest-tools". Cela va permettre à faire fonctionner la connexion réseau.
 
