@@ -1,5 +1,9 @@
 # Labo 2
 
+Contributeurs: Basil Huwart, Thibault Delime, Léon de Ryckel groupe 31
+
+
+
 ### 1.Introduction
 
 Ce laboratoire s'inscrit dans le cadre du cours d’administration des réseaux et vise à introduire les concepts de clustering et de Storage Area Network (SAN). L’objectif est de mettre en place un cluster Proxmox fonctionnel composé de deux hyperviseurs et de configurer un espace SAN accessible par les deux nœuds pour mutualiser les ressources de stockage. Le succès du laboratoire sera validé lorsque deux machines virtuelles situées sur des hyperviseurs différents pourront communiquer entre elles.
