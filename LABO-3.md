@@ -151,3 +151,32 @@ Ensuite, nous activons la règle de complexité des mots de passes.
 Enfin, nous activons la connexion en RDP.
 
 ![Capture d’écran 2024-11-19 180115](https://github.com/user-attachments/assets/c6458c18-2871-408e-b767-df5da8e59c62)
+
+## Questions 
+
+Que signifie l’acronyme “FSMO” dans le cadre de ce cours ?
+FSMO, pour Flexible Single Master Operation, est un modèle d'Active Directory qui définit des rôles essentiels pour garantir le bon fonctionnement du domaine, notamment en assurant l'authentification et les autorisations des utilisateurs sans interruption.
+
+Les rôles FSMO sont les suivants :
+
+RID Master
+PDC Emulator
+Domain Naming Master
+Infrastructure Master
+
+Qu’est-ce qu’une GPO et à quoi sert-elle ?
+Une GPO (Group Policy Object) est un ensemble de paramètres configurés pour un groupe d’utilisateurs ou d’ordinateurs auquel elle est appliquée.
+
+Elle permet :d’attribuer des rôles spécifiques (ex. : synchronisation NTP, autorisation de connexion RDP),
+de définir des règles obligatoires comme la complexité minimale requise pour les mots de passe des utilisateurs.
+
+Quelle est la différence entre un Security Group et un Distribution Group dans les User Groups ? Quels sont les scopes possibles d’un Security Group et à quoi correspondent-ils ?
+
+Security Group : permet d’attribuer des permissions d’accès aux ressources partagées pour les membres du groupe.
+Distribution Group : utilisé pour créer des listes de distribution d’e-mails.
+Les scopes possibles pour un Security Group sont :
+Domain Local : utilisable uniquement dans le domaine où il a été créé.
+Global : utilisable uniquement dans l’Active Directory où il a été créé.
+Universal : utilisable dans toute la forêt (forest) Active Directory.
+
+
