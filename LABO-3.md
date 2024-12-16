@@ -1,3 +1,5 @@
+Auteurs : Basile Huwart, Thibault Delime, Léon de Ryckel
+
 # LABO 3
 ## Avant de commencer
 Avant de réaliser le labo 3, il faut faire de l'espace pour l'ISO des machines Windows Server 2022, nous avons donc vidé les disques des autres ISO que nous avions installés. (ici le disque VMs)
