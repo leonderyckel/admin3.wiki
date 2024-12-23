@@ -129,6 +129,9 @@ sudo docker compose -f compose.yml up -d
 LibreNMS est maintenant configuré et en cours d'exécution.
 
 
+## Étape 7 : Acceder à Librenms
+
+![image](https://github.com/user-attachments/assets/c44aabd3-50fd-41c4-a964-e0f595870c00)
 
 
 
