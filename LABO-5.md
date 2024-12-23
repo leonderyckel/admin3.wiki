@@ -132,6 +132,8 @@ LibreNMS est maintenant configuré et en cours d'exécution.
 ## Étape 7 : Acceder à Librenms
 
 ![image](https://github.com/user-attachments/assets/c44aabd3-50fd-41c4-a964-e0f595870c00)
+![image](https://github.com/user-attachments/assets/93fab7fc-8102-4efd-9d98-c01dbfc75a83)
+
 
 
 
