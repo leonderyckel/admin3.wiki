@@ -38,4 +38,10 @@ installer les packets nécessaires pour créer et configurer le serveur LibreNMS
 apt install apt-transport-https lsb-release ca-certificates wget acl curl fping git graphviz imagemagick mariadb-client mariadb-server mtr-tiny nginx-full nmap php-cli php-curl php-fpm php-gd php-gmp php-mbstring php-mysql php-snmp php-xml php-zip python3-dotenv python3-pymysql python3-redis python3-setuptools python3-systemd python3-pip rrdtool snmp snmpd unzip whois
 </pre>
 
+* Téléchargement de LibreNMS
+Nous allons ensuite telecharger LibreNMS dans le répertoire "/opt"  :
+<pre>
+cd /opt
+git clone https://github.com/librenms/librenms.git
+</pre>
 
