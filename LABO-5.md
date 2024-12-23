@@ -125,8 +125,7 @@ Lancez les conteneurs nécessaires pour LibreNMS avec la commande suivante :
 ```bash
 sudo docker compose -f compose.yml up -d
 ```
-![image](https://github.com/user-attachments/assets/aea0c60e-d94f-4c61-bd5d-f13ebd3ae35b)
-
+![image](https://github.com/user-attachments/assets/3fd5c520-f13e-4baf-9e86-cd265f35d349)
 LibreNMS est maintenant configuré et en cours d'exécution.
 
 
