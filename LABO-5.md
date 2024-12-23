@@ -9,4 +9,26 @@ Nous allons installer une nouvelle vm appellé monitoring (réferez vous au tp1 
 
 ###  Monitoring LibreNMS
 
+* Mise à jour des packages sur Debian
+
+modifiez le fichier `/etc/apt/sources.list` avec la commande suivante :
+<pre>
+nano /etc/apt/sources.list
+</pre>
+
+Ensuite, remplacez les lignes existantes par :
+<pre>
+deb http://deb.debian.org/debian bookworm main contrib non-free
+deb http://security.debian.org/debian-security bookworm-security main contrib non-free
+deb http://deb.debian.org/debian bookworm-updates main contrib non-free
+</pre>
+
 ![image](https://github.com/user-attachments/assets/248084bf-d36c-4229-9469-f12412a80ec0)
+
+
+Sauvegardez le fichier et relancez la commande suivante pour mettre à jour les packages :
+<pre>
+apt update
+</pre>
+
+
