@@ -49,29 +49,6 @@ sudo apt update
 ## Étape 1 : Configuration des dépôts pour Debian
 Pour installer Docker, commencez par mettre à jour les sources de votre système Debian.
 
-### Modification du fichier des sources
-
-Exécutez la commande suivante pour éditer le fichier des sources :
-```bash
-nano /etc/apt/sources.list
-```
-
-Ajoutez les lignes suivantes à ce fichier :
-```bash
-deb http://deb.debian.org/debian bookworm main contrib non-free non-free-firmware
-deb http://security.debian.org/debian-security bookworm-security main contrib non-free non-free-firmware
-deb http://deb.debian.org/debian bookworm-updates main contrib non-free non-free-firmware
-```
-
----
-
-## Étape 2 : Mise à jour et installation des paquets requis
-
-### Mise à jour des paquets
-Mettez à jour la liste des paquets disponibles avec :
-```bash
-apt update
-```
 
 ### Installation des dépendances nécessaires
 Installez les paquets requis pour ajouter les dépôts Docker :
