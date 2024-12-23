@@ -45,3 +45,8 @@ cd /opt
 git clone https://github.com/librenms/librenms.git
 </pre>
 
+on crée un utilisateur
+<pre>
+/usr/sbin/useradd librenms -d /opt/librenms -M -r -s "$(which bash)"
+</pre>
+
