@@ -108,6 +108,7 @@ Ajoutez les lignes suivantes dans la section `[mysqld]` :
 innodb_file_per_table=1
 lower_case_table_names=0
 ```
+![image](https://github.com/user-attachments/assets/f5b719be-4efc-4e2b-a0b6-588ea8ed6678)
 
 Appliquez les changements :
 
