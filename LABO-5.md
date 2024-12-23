@@ -72,6 +72,9 @@ Ajoutez les dépôts Docker au fichier de configuration des sources :
 echo "deb [arch=amd64 signed-by=/usr/share/keyrings/docker-archive-keyring.gpg] https://download.docker.com/linux/debian bookworm stable" | tee /etc/apt/sources.list.d/docker.list > /dev/null
 ```
 
+![image](https://github.com/user-attachments/assets/5813b0d7-8116-45f8-b597-199c6a9747ad)
+
+
 ---
 
 ## Étape 4 : Installation de Docker
