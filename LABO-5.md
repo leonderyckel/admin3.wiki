@@ -119,19 +119,17 @@ Naviguez jusqu'au dossier contenant les fichiers d'exemple :
 cd docker-master/examples/compose
 ```
 
-### Configuration des fichiers nécessaires
-Modifiez le fichier `.env` pour définir un mot de passe MySQL personnalisé.
-
----
-
 ## Étape 6 : Démarrage des conteneurs Docker
 
 Lancez les conteneurs nécessaires pour LibreNMS avec la commande suivante :
 ```bash
 sudo docker compose -f compose.yml up -d
 ```
+![image](https://github.com/user-attachments/assets/aea0c60e-d94f-4c61-bd5d-f13ebd3ae35b)
 
 LibreNMS est maintenant configuré et en cours d'exécution.
+
+
 
 
 
