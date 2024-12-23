@@ -255,5 +255,5 @@ sudo cp /opt/librenms/misc/librenms.logrotate /etc/logrotate.d/librenms
 Votre installation de LibreNMS est maintenant terminée et fonctionnelle ! Vous pouvez accéder à l’interface web pour finaliser la configuration.
 
 
-
+![image](https://github.com/user-attachments/assets/11f7dc43-0861-4a58-974e-cc38e8871525)
 
