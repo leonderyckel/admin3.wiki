@@ -31,4 +31,11 @@ Sauvegardez le fichier et relancez la commande suivante pour mettre à jour les 
 apt update
 </pre>
 
+*  Installation des packages requis
+installer les packets nécessaires pour créer et configurer le serveur LibreNMS en exécutant la commande suivante :
+
+<pre>
+apt install apt-transport-https lsb-release ca-certificates wget acl curl fping git graphviz imagemagick mariadb-client mariadb-server mtr-tiny nginx-full nmap php-cli php-curl php-fpm php-gd php-gmp php-mbstring php-mysql php-snmp php-xml php-zip python3-dotenv python3-pymysql python3-redis python3-setuptools python3-systemd python3-pip rrdtool snmp snmpd unzip whois
+</pre>
+
 
