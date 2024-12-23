@@ -9,5 +9,4 @@ Nous allons installer une nouvelle vm appellé monitoring (réferez vous au tp1 
 
 ###  Monitoring LibreNMS
 
-![image](https://github.com/user-attachments/assets/6a9c7ded-ab17-4057-91d1-2fd241ececd1)
-
+![image](https://github.com/user-attachments/assets/248084bf-d36c-4229-9469-f12412a80ec0)
