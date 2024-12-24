@@ -189,13 +189,13 @@ Appliquez les modifications et redémarrez le service SNMP.
 
 ![image](https://github.com/user-attachments/assets/565caeb2-3e64-45c7-af96-4ed55c8f6bfd)
 
-* Ajout d'un équipement dans LibreNMS
+* Ajout de windows dans LibreNMS
 
 Accéder à l’interface web de LibreNMS :
 
 Ouvrez un navigateur et connectez-vous à l’adresse IP de votre serveur LibreNMS.
 
-Ajouter un nouvel équipement :
+Ajouter un nouveau device:
 
 Allez dans device> Ajouter un device.
 ![image](https://github.com/user-attachments/assets/7412f968-34c8-4f47-986f-939b02399d7e)
@@ -254,14 +254,12 @@ iptables -A INPUT -p udp --dport 161 -j ACCEPT
 
 Connectez-vous à l’interface de LibreNMS.
 
-Ajoutez les informations SNMP de Proxmox dans la section Équipements > Ajouter un équipement.
+Ajoutez les informations SNMP de Proxmox dans la section device> Ajouter un device.
 
 
 
 
-Laissez LibreNMS effectuer une découverte et un polling pour collecter les données de l’équipement.
-
-
+Laissez LibreNMS effectuer une découverte et un polling pour collecter les données.
 
 ![image](https://github.com/user-attachments/assets/0c7f5b82-a8a6-4b46-8a80-51dc4fa24eae)
 
