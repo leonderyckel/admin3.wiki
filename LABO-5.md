@@ -148,14 +148,47 @@ Vous êtes maintenant connecté à LibreNMS et pouvez commencer à surveiller vo
 ![image](https://github.com/user-attachments/assets/c44aabd3-50fd-41c4-a964-e0f595870c00)
 ![image](https://github.com/user-attachments/assets/93fab7fc-8102-4efd-9d98-c01dbfc75a83)
 
+### Ajout d'une machine Windows
+
+Pour intégrer une machine Windows dans LibreNMS, il est nécessaire d’activer le protocole SNMP (Simple Network Management Protocol) sur les ports 161 et 162. Voici les étapes principales :
+
+* Activer SNMP sur Windows
+
+Ouvrir le Gestionnaire de serveur :
+Lancez le Gestionnaire de serveur sur votre machine Windows 2022.
 
 
+
+
+Installer le service SNMP :
+
+Naviguez vers : Ajouter des rôles et fonctionnalités > Fonctionnalités.
 ![image](https://github.com/user-attachments/assets/9cf9e117-4a03-4deb-b1fd-c2a827786b10)
-
 ![image](https://github.com/user-attachments/assets/7cb1d5bf-0b98-4eb9-b2dd-6223b976d30c)
 
+
+Cochez l’option Service SNMP et procédez à l’installation.
+
+Configurer le service SNMP :
 ![image](https://github.com/user-attachments/assets/83619960-963c-4ce6-97a9-a64742fe6f40)
 ![image](https://github.com/user-attachments/assets/764c7856-561c-41ef-85ef-9a798c3b8f60)
+
+Allez dans Outils > Services.
+
+Recherchez Service SNMP, faites un clic droit et sélectionnez Propriétés.
+
+Définissez le Type de démarrage sur Automatique.
+
+Sous l’onglet Sécurité, ajoutez un nom de communauté (par exemple, public) et spécifiez les hôtes autorisés (par exemple, l’IP du serveur LibreNMS).
+
+Appliquez les modifications et redémarrez le service SNMP.
+
+
+
+
+
+
+
 
 ![image](https://github.com/user-attachments/assets/565caeb2-3e64-45c7-af96-4ed55c8f6bfd)
 ![image](https://github.com/user-attachments/assets/7412f968-34c8-4f47-986f-939b02399d7e)
