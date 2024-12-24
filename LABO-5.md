@@ -193,26 +193,31 @@ Appliquez les modifications et redémarrez le service SNMP.
 
 Accéder à l’interface web de LibreNMS :
 
-Ouvrez un navigateur et connectez-vous à l’adresse IP de votre serveur LibreNMS (par exemple, http://10.44.1.11:8000).
+Ouvrez un navigateur et connectez-vous à l’adresse IP de votre serveur LibreNMS.
 
 Ajouter un nouvel équipement :
 
 Allez dans Équipements > Ajouter un équipement.
+![image](https://github.com/user-attachments/assets/7412f968-34c8-4f47-986f-939b02399d7e)
+
 
 Renseignez les informations de l’appareil (IP, communauté SNMP, etc.).
 
+![image](https://github.com/user-attachments/assets/e2994bd0-d2a5-461d-88d2-bc2e9d7c151b)
+
+
 Cliquez sur Ajouter pour enregistrer.
+![image](https://github.com/user-attachments/assets/44cf44ba-106e-457c-a883-d0f6081cfd6d)
+
 
 Configurer les paramètres supplémentaires :
 
 Renommez l’équipement et ajustez les paramètres comme le hostname ou l’IP.
 
-Laissez LibreNMS effectuer une découverte et un polling pour collecter les données de l’équipement.
-![image](https://github.com/user-attachments/assets/7412f968-34c8-4f47-986f-939b02399d7e)
-![image](https://github.com/user-attachments/assets/e2994bd0-d2a5-461d-88d2-bc2e9d7c151b)
-![image](https://github.com/user-attachments/assets/44cf44ba-106e-457c-a883-d0f6081cfd6d)
-
 ![image](https://github.com/user-attachments/assets/a00c30e5-72f3-440f-a328-26d0a6dec57b)
+
+
+Laissez LibreNMS effectuer une découverte et un polling pour collecter les données de l’équipement.
 ![image](https://github.com/user-attachments/assets/010ca662-9b13-49f8-9808-b59e374194a6)
 
 
