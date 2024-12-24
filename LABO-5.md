@@ -305,6 +305,7 @@ Les **OID** (Object Identifiers) attribuent une adresse unique à chaque composa
 2. **Objets organisés en tableaux** : Groupés dans des tables MIB.
 
 Voici une vue générale de l'arborescence des OID :
+
 ![3-s2 0-B9780123744616000136-gr3](https://github.com/user-attachments/assets/5ba01a6d-6f24-4abb-8706-df449f31ec20)
 
 
