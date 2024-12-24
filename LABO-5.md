@@ -250,7 +250,7 @@ iptables -A INPUT -p udp --dport 161 -j ACCEPT
 ```
 
 
-Ajouter Proxmox dans LibreNMS
+### Ajouter Proxmox dans LibreNMS
 
 Connectez-vous à l’interface de LibreNMS.
 
