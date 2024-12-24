@@ -215,11 +215,55 @@ Configurer les paramètres supplémentaires :
 Renommez l’équipement et ajustez les paramètres comme le hostname ou l’IP.
 
 ![image](https://github.com/user-attachments/assets/a00c30e5-72f3-440f-a328-26d0a6dec57b)
-
-
-Laissez LibreNMS effectuer une découverte et un polling pour collecter les données de l’équipement.
 ![image](https://github.com/user-attachments/assets/010ca662-9b13-49f8-9808-b59e374194a6)
 
 
+Ajout des Proxmox
+
+Installation et configuration de SNMP sur Proxmox
+
+Configurer les dépôts :
+Modifiez le fichier /etc/apt/sources.list pour inclure les dépôts nécessaires :
+```bash
+deb http://ftp.debian.org/debian bookworm main contrib
+deb http://ftp.debian.org/debian bookworm-updates main contrib
+deb http://download.proxmox.com/debian/pve bookworm pve-no-subscription
+deb http://security.debian.org/debian-security bookworm-security main contrib
+```
+Installer SNMP :
+Exécutez les commandes suivantes :
+```bash
+apt update
+apt install snmp snmpd snmp-mibs-downloader -y
+```
+Configurer SNMP :
+Modifiez le fichier /etc/snmp/snmpd.conf pour inclure :
+```bash
+agentAddress udp:161
+rocommunity public default
+rocommunity6 public default
+```
+Redémarrer SNMP et configurer le pare-feu :
+```bash
+systemctl restart snmpd
+iptables -A INPUT -p udp --dport 161 -j ACCEPT
+```
+
+
+Ajouter Proxmox dans LibreNMS
+
+Connectez-vous à l’interface de LibreNMS.
+
+Ajoutez les informations SNMP de Proxmox dans la section Équipements > Ajouter un équipement.
+
+
+
+
+Laissez LibreNMS effectuer une découverte et un polling pour collecter les données de l’équipement.
+
+
+
 ![image](https://github.com/user-attachments/assets/0c7f5b82-a8a6-4b46-8a80-51dc4fa24eae)
+
+On effectue la meme chose pour le second hyperviseur
 ![image](https://github.com/user-attachments/assets/745b6392-eaa0-49f8-99e5-0b8511139dc8)
