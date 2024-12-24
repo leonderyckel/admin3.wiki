@@ -131,6 +131,20 @@ LibreNMS est maintenant configuré et en cours d'exécution.
 
 ## Étape 7 : Acceder à Librenms
 
+LibreNMS est accessible via le conteneur Docker. Utilisez l’adresse IP de la machine (par exemple, 10.44.1.11:8000) pour accéder à l’interface web.
+
+Ouvrez votre navigateur et entrez l’URL suivante :
+
+http://192.168.2.2:8000
+
+Créez un compte utilisateur (vous pouvez utiliser l’identifiant admin ou un autre nom d’utilisateur préféré).
+
+Connectez-vous avec vos informations de connexion pour accéder au tableau de bord.
+
+Vous êtes maintenant connecté à LibreNMS et pouvez commencer à surveiller vos systèmes.
+
+
+
 ![image](https://github.com/user-attachments/assets/c44aabd3-50fd-41c4-a964-e0f595870c00)
 ![image](https://github.com/user-attachments/assets/93fab7fc-8102-4efd-9d98-c01dbfc75a83)
 
