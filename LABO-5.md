@@ -158,3 +158,4 @@ Vous êtes maintenant connecté à LibreNMS et pouvez commencer à surveiller vo
 ![image](https://github.com/user-attachments/assets/764c7856-561c-41ef-85ef-9a798c3b8f60)
 
 ![image](https://github.com/user-attachments/assets/565caeb2-3e64-45c7-af96-4ed55c8f6bfd)
+![image](https://github.com/user-attachments/assets/7412f968-34c8-4f47-986f-939b02399d7e)
