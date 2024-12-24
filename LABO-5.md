@@ -265,3 +265,52 @@ Laissez LibreNMS effectuer une découverte et un polling pour collecter les donn
 
 On effectue la meme chose pour le second hyperviseur
 ![image](https://github.com/user-attachments/assets/745b6392-eaa0-49f8-99e5-0b8511139dc8)
+
+
+### Synthèse SNMP
+Qu'est-ce que le SNMP et son utilité ?
+Le protocole SNMP (Simple Network Management Protocol) appartient à la famille TCP/IP, plus précisément à la couche application. Il est utilisé pour échanger des informations de gestion entre divers dispositifs réseau.
+
+En termes simples, ce protocole est principalement employé pour surveiller et gérer plusieurs équipements au sein d'un réseau.
+
+Les concepts clés du SNMP
+Les systèmes de gestion de réseau basés sur SNMP reposent sur les éléments suivants :
+
+Un superviseur (manager)
+Des nœuds (nodes)
+Des agents SNMP
+Une MIB (Management Information Base)
+Des OID SNMP (Object Identifiers)
+Une base de données pour la gestion informatique
+La MIB
+Une MIB décrit comment les données sont échangées dans le système SNMP. Chaque agent SNMP dispose de sa propre base de données contenant les informations spécifiques au dispositif surveillé. Cette base agit comme un référentiel partagé entre l'agent et le gestionnaire SNMP.
+
+Les OID SNMP
+Un OID (Object Identifier) est une adresse unique attribuée à un composant, permettant de l’identifier dans le système. Les objets définis par une seule instance sont qualifiés de scalaires, tandis que ceux ayant plusieurs instances sont organisés en tables MIB, appelées tableaux.
+
+Les Community Strings
+Dans les versions SNMPv1 et SNMPv2, les community strings servent d’authentification entre le manager et les agents. Elles fonctionnent comme un couple identifiant/mot de passe pour accéder à un agent SNMP.
+Cette méthode a toutefois été remplacée avec l'arrivée de SNMPv3.
+
+SNMPv3 et ses améliorations
+La version 3 introduit une authentification basée sur des utilisateurs et utilise des protocoles de chiffrement pour renforcer la sécurité. Selon IBM, elle offre également les fonctionnalités suivantes :
+
+Intégrité des données : Garantit que les informations n'ont pas été modifiées (ex. : protection contre les attaques de type MIM).
+Authentification : Vérifie que la demande ou la réponse provient bien de la source attendue.
+Confidentialité des messages : Protège les communications contre les interceptions non autorisées.
+User-Based Security Model (USM)
+Avec SNMPv3, les community strings sont remplacées par un mécanisme d’authentification par utilisateur. Les agents et les gestionnaires partagent une liste d’utilisateurs, chaque utilisateur ayant une clé unique.
+Lorsqu’un appareil SNMPv3 envoie un message, un hash est généré à partir de ce message en utilisant la clé associée. Ce hash est ensuite inclus dans le message pour garantir son authenticité. Si le destinataire peut recréer le même hash, cela confirme que le message provient d’une source fiable.
+
+SNMP Trap
+Un SNMP Trap est une unité de données utilisée pour informer le superviseur (manager) d’un événement particulier sur le réseau, sans attendre une requête explicite.
+
+Les traps se caractérisent généralement par :
+
+Un événement déclencheur
+Une configuration spécifique sur l'appareil
+Des requêtes asynchrones
+Il existe deux types de traps :
+
+Traps standard : Définies par le RFC 1215, elles incluent des événements comme coldStart, warmStart, linkDown, linkUp, authenticationFailure, etc.
+Traps spécifiques à l'entreprise : Personnalisables pour répondre à des besoins précis.
