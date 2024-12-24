@@ -197,7 +197,7 @@ Ouvrez un navigateur et connectez-vous à l’adresse IP de votre serveur LibreN
 
 Ajouter un nouvel équipement :
 
-Allez dans Équipements > Ajouter un équipement.
+Allez dans device> Ajouter un device.
 ![image](https://github.com/user-attachments/assets/7412f968-34c8-4f47-986f-939b02399d7e)
 
 
@@ -218,7 +218,7 @@ Renommez l’équipement et ajustez les paramètres comme le hostname ou l’IP.
 ![image](https://github.com/user-attachments/assets/010ca662-9b13-49f8-9808-b59e374194a6)
 
 
-Ajout des Proxmox
+### Ajout des Proxmox
 
 Installation et configuration de SNMP sur Proxmox
 
@@ -250,7 +250,7 @@ iptables -A INPUT -p udp --dport 161 -j ACCEPT
 ```
 
 
-### Ajouter Proxmox dans LibreNMS
+* Ajouter Proxmox dans LibreNMS
 
 Connectez-vous à l’interface de LibreNMS.
 
