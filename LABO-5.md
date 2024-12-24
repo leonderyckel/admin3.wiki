@@ -148,74 +148,84 @@ Vous êtes maintenant connecté à LibreNMS et pouvez commencer à surveiller vo
 ![image](https://github.com/user-attachments/assets/c44aabd3-50fd-41c4-a964-e0f595870c00)
 ![image](https://github.com/user-attachments/assets/93fab7fc-8102-4efd-9d98-c01dbfc75a83)
 
-### Ajout d'une machine Windows
+## Ajout d'une machine Windows dans LibreNMS
 
 Pour intégrer une machine Windows dans LibreNMS, il est nécessaire d’activer le protocole SNMP (Simple Network Management Protocol) sur les ports 161 et 162. Voici les étapes principales :
 
-* Activer SNMP sur Windows
+---
 
-Ouvrir le Gestionnaire de serveur :
-Lancez le Gestionnaire de serveur sur votre machine Windows 2022.
+### Étape 1 : Activer SNMP sur Windows
 
+#### Ouvrir le Gestionnaire de serveur
 
+Lancez le Gestionnaire de serveur sur votre machine Windows Server 2022.
 
+#### Installer le service SNMP
 
-Installer le service SNMP :
+1. Naviguez vers : **Ajouter des rôles et fonctionnalités** > **Fonctionnalités**.
 
-Naviguez vers : Ajouter des rôles et fonctionnalités > Fonctionnalités.
-![image](https://github.com/user-attachments/assets/9cf9e117-4a03-4deb-b1fd-c2a827786b10)
-![image](https://github.com/user-attachments/assets/7cb1d5bf-0b98-4eb9-b2dd-6223b976d30c)
+   ![Ajout des fonctionnalités](https://github.com/user-attachments/assets/9cf9e117-4a03-4deb-b1fd-c2a827786b10)
 
+   ![Sélection des rôles](https://github.com/user-attachments/assets/7cb1d5bf-0b98-4eb9-b2dd-6223b976d30c)
 
-Cochez l’option Service SNMP et procédez à l’installation.
+2. Cochez l’option **Service SNMP** et procédez à l’installation.
 
-Configurer le service SNMP :
-![image](https://github.com/user-attachments/assets/83619960-963c-4ce6-97a9-a64742fe6f40)
-![image](https://github.com/user-attachments/assets/764c7856-561c-41ef-85ef-9a798c3b8f60)
+#### Configurer le service SNMP
 
-Allez dans Outils > Services.
+1. Allez dans **Outils** > **Services**.
 
-Recherchez Service SNMP, faites un clic droit et sélectionnez Propriétés.
+   ![Outils Services](https://github.com/user-attachments/assets/83619960-963c-4ce6-97a9-a64742fe6f40)
 
-Définissez le Type de démarrage sur Automatique.
+2. Recherchez **Service SNMP**, faites un clic droit et sélectionnez **Propriétés**.
 
-Sous l’onglet Sécurité, ajoutez un nom de communauté (par exemple, public) et spécifiez les hôtes autorisés (par exemple, l’IP du serveur LibreNMS).
+   ![Configuration SNMP](https://github.com/user-attachments/assets/764c7856-561c-41ef-85ef-9a798c3b8f60)
 
-Appliquez les modifications et redémarrez le service SNMP.
+3. Définissez le **Type de démarrage** sur **Automatique**.
 
+4. Sous l’onglet **Sécurité** :
+   - Ajoutez un nom de communauté (par exemple, "public").
+   - Spécifiez les hôtes autorisés (par exemple, l’IP du serveur LibreNMS).
 
+5. Appliquez les modifications et redémarrez le service SNMP.
 
+   ![Redémarrage SNMP](https://github.com/user-attachments/assets/565caeb2-3e64-45c7-af96-4ed55c8f6bfd)
 
+---
 
-![image](https://github.com/user-attachments/assets/565caeb2-3e64-45c7-af96-4ed55c8f6bfd)
+### Étape 2 : Ajouter Windows dans LibreNMS
 
-* Ajout de windows dans LibreNMS
+#### Accéder à l’interface web de LibreNMS
 
-Accéder à l’interface web de LibreNMS :
+1. Ouvrez un navigateur et connectez-vous à l’adresse IP de votre serveur LibreNMS.
 
-Ouvrez un navigateur et connectez-vous à l’adresse IP de votre serveur LibreNMS.
+#### Ajouter un nouveau device
 
-Ajouter un nouveau device:
+1. Allez dans **Device** > **Ajouter un device**.
 
-Allez dans device> Ajouter un device.
-![image](https://github.com/user-attachments/assets/7412f968-34c8-4f47-986f-939b02399d7e)
+   ![Ajouter un device](https://github.com/user-attachments/assets/7412f968-34c8-4f47-986f-939b02399d7e)
 
+2. Renseignez les informations de l’appareil (IP, communauté SNMP, etc.).
 
-Renseignez les informations de l’appareil (IP, communauté SNMP, etc.).
+   ![Informations device](https://github.com/user-attachments/assets/e2994bd0-d2a5-461d-88d2-bc2e9d7c151b)
 
-![image](https://github.com/user-attachments/assets/e2994bd0-d2a5-461d-88d2-bc2e9d7c151b)
+3. Cliquez sur **Ajouter** pour enregistrer.
 
+   ![Enregistrement device](https://github.com/user-attachments/assets/44cf44ba-106e-457c-a883-d0f6081cfd6d)
 
-Cliquez sur Ajouter pour enregistrer.
-![image](https://github.com/user-attachments/assets/44cf44ba-106e-457c-a883-d0f6081cfd6d)
+#### Configurer les paramètres supplémentaires
 
+1. Renommez l’équipement et ajustez les paramètres (hostname, IP, etc.).
 
-Configurer les paramètres supplémentaires :
+   ![Renommer device](https://github.com/user-attachments/assets/a00c30e5-72f3-440f-a328-26d0a6dec57b)
 
-Renommez l’équipement et ajustez les paramètres comme le hostname ou l’IP.
+   ![Paramètres supplémentaires](https://github.com/user-attachments/assets/010ca662-9b13-49f8-9808-b59e374194a6)
 
-![image](https://github.com/user-attachments/assets/a00c30e5-72f3-440f-a328-26d0a6dec57b)
-![image](https://github.com/user-attachments/assets/010ca662-9b13-49f8-9808-b59e374194a6)
+---
+
+### Résultat
+
+Votre machine Windows est maintenant intégrée dans LibreNMS et prête à être monitorée.
+
 
 
 ### Ajout des Proxmox
