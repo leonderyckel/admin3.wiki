@@ -268,50 +268,79 @@ On effectue la meme chose pour le second hyperviseur
 
 
 ### Synthèse SNMP
+# SNMP (Simple Network Management Protocol)
 
-* Qu'est-ce que le SNMP et son utilité ?
-Le protocole SNMP (Simple Network Management Protocol) appartient à la famille TCP/IP, plus précisément à la couche application. Il est utilisé pour échanger des informations de gestion entre divers dispositifs réseau.
+## Qu'est-ce que le SNMP ?
 
-En termes simples, ce protocole est principalement employé pour surveiller et gérer plusieurs équipements au sein d'un réseau.
+Le protocole **SNMP** (Simple Network Management Protocol) fait partie de la famille TCP/IP, plus précisément au niveau de la couche application. Il permet d'échanger des informations de gestion entre des dispositifs réseau. En d'autres termes, il est couramment utilisé pour surveiller et administrer les équipements connectés dans un réseau.
 
-Les concepts clés du SNMP
-Les systèmes de gestion de réseau basés sur SNMP reposent sur les éléments suivants 
-Un superviseur (manager)
-Des nœuds (nodes)
-Des agents SNMP
-Une MIB (Management Information Base)
-Des OID SNMP (Object Identifiers)
-Une base de données pour la gestion informatique
+---
 
-* La MIB
-Une MIB décrit comment les données sont échangées dans le système SNMP. Chaque agent SNMP dispose de sa propre base de données contenant les informations spécifiques au dispositif surveillé. Cette base agit comme un référentiel partagé entre l'agent et le gestionnaire SNMP.
+## Principes de base du SNMP
 
-* Les OID SNMP
-Un OID (Object Identifier) est une adresse unique attribuée à un composant, permettant de l’identifier dans le système. Les objets définis par une seule instance sont qualifiés de scalaires, tandis que ceux ayant plusieurs instances sont organisés en tables MIB, appelées tableaux.
+Les systèmes de gestion SNMP reposent sur plusieurs éléments principaux :
+- **Superviseur** (Manager)
+- **Nœuds** (Nodes)
+- **Agents SNMP**
+- **MIB** (Management Information Base)
+- **OID SNMP** (Object Identifiers)
+- Une base de données pour la gestion informatique
 
-* Les Community Strings
-Dans les versions SNMPv1 et SNMPv2, les community strings servent d’authentification entre le manager et les agents. Elles fonctionnent comme un couple identifiant/mot de passe pour accéder à un agent SNMP.
-Cette méthode a toutefois été remplacée avec l'arrivée de SNMPv3.
+---
 
-* SNMPv3 et ses améliorations
-La version 3 introduit une authentification basée sur des utilisateurs et utilise des protocoles de chiffrement pour renforcer la sécurité. Selon IBM, elle offre également les fonctionnalités suivantes :
+## La MIB
 
-Intégrité des données : Garantit que les informations n'ont pas été modifiées (ex. : protection contre les attaques de type MIM).
-Authentification : Vérifie que la demande ou la réponse provient bien de la source attendue.
-Confidentialité des messages : Protège les communications contre les interceptions non autorisées.
-User-Based Security Model (USM)
-Avec SNMPv3, les community strings sont remplacées par un mécanisme d’authentification par utilisateur. Les agents et les gestionnaires partagent une liste d’utilisateurs, chaque utilisateur ayant une clé unique.
-Lorsqu’un appareil SNMPv3 envoie un message, un hash est généré à partir de ce message en utilisant la clé associée. Ce hash est ensuite inclus dans le message pour garantir son authenticité. Si le destinataire peut recréer le même hash, cela confirme que le message provient d’une source fiable.
+La **MIB** (Management Information Base) définit comment les données sont structurées et échangées dans le système SNMP. Chaque agent SNMP dispose d'une base de données unique contenant des informations sur l'appareil surveillé. Cette base agit comme un point de référence partagé entre l'agent et le gestionnaire SNMP.
 
-* SNMP Trap
-Un SNMP Trap est une unité de données utilisée pour informer le superviseur (manager) d’un événement particulier sur le réseau, sans attendre une requête explicite.
+![mib-tree-colorful](https://github.com/user-attachments/assets/f85d1c9d-3ef0-4a45-80f6-7f79f4b9007b)
 
-Les traps se caractérisent généralement par :
 
-Un événement déclencheur
-Une configuration spécifique sur l'appareil
-Des requêtes asynchrones
-Il existe deux types de traps :
 
-Traps standard : Définies par le RFC 1215, elles incluent des événements comme coldStart, warmStart, linkDown, linkUp, authenticationFailure, etc.
-Traps spécifiques à l'entreprise : Personnalisables pour répondre à des besoins précis.
+---
+
+## Les OID SNMP
+
+Les **OID** (Object Identifiers) attribuent une adresse unique à chaque composant afin qu'il puisse être identifié par le système. On distingue deux types principaux d'OID :
+1. **Objets scalaires** : Définis par une seule instance.
+2. **Objets organisés en tableaux** : Groupés dans des tables MIB.
+
+Voici une vue générale de l'arborescence des OID :
+![3-s2 0-B9780123744616000136-gr3](https://github.com/user-attachments/assets/5ba01a6d-6f24-4abb-8706-df449f31ec20)
+
+
+
+---
+
+## Community Strings
+
+Les **community strings** servent à authentifier les communications entre le manager et les agents SNMP dans les versions SNMPv1 et SNMPv2. Elles fonctionnent comme un identifiant et un mot de passe pour accéder à un agent SNMP. Cependant, elles ont été remplacées avec l'introduction de SNMPv3.
+
+
+![what-are-SNMP-community-strings](https://github.com/user-attachments/assets/2d836072-bd12-420e-aadd-8bc5bec44d46)
+
+
+---
+
+## SNMPv3 : Améliorations et Sécurité
+
+La version 3 de SNMP apporte une authentification basée sur les utilisateurs et des protocoles de chiffrement, offrant une meilleure sécurité. Elle introduit les avantages suivants :
+- **Intégrité des données** : Protection contre les modifications (par exemple, en cas d'attaque de type MIM).
+- **Authentification** : Garantie que les messages proviennent bien de la source attendue.
+- **Confidentialité** : Protection des communications contre les interceptions.
+
+Le **User-Based Security Model (USM)**, utilisé dans SNMPv3, remplace les community strings par une authentification basée sur des utilisateurs. Chaque utilisateur possède une clé unique utilisée pour générer un hash ajouté à chaque message.
+
+---
+
+## SNMP Traps
+
+Les **SNMP Traps** permettent à un agent de notifier le gestionnaire d'événements importants sans attendre une requête explicite. Ces notifications sont caractérisées par :
+- Un **événement déclencheur**
+- Une **configuration spécifique** sur l'équipement
+- Des **requêtes asynchrones**
+
+Les traps peuvent être de deux types :
+1. **Traps standards** : Définis par le RFC 1215 (par exemple, coldStart, warmStart, linkDown, linkUp, etc.).
+2. **Traps spécifiques à l'entreprise** : Adaptés à des besoins particuliers.
+
+---
